@@ -9,7 +9,8 @@ Welcome! I am a Ph.D. candidate in Computer Science and Technology at Xi'an Jiao
 
 ## Research Interests
 
-- **Remote sensing images process Multimodal Machine learning Deep learning** 
+- **Remote Sensing Images Process**
+- **Multimodal Machine learning/Deep learning** 
 
 ## News
 

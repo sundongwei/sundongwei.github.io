@@ -84,11 +84,14 @@
         </a>
         {% endif %}
 
-        {% if site.arxiv %}
-        <a style="margin: 0 5px 0 0" href="{{ site.arxiv }}">
-          <i class="ai ai-arxiv" style="font-size:1.3rem;"></i>
-        </a>
-        {% endif %}
+      {% if site.arxiv %}
+      <a style="margin: 0 5px 0 0" href="{{ site.arxiv }}" target="_blank" rel="noopener">
+        <img src="/assets/img/arxiv-logomark.svg"
+            alt="arXiv"
+            style="height:1.3rem; vertical-align:middle; margin-top:-0.1rem; filter: brightness(0) invert(1);">
+      </a>
+      {% endif %}
+
 
         {% if site.twitter %}
         <a style="margin: 0 0 0 0" href="{{ site.twitter }}">
