@@ -1,0 +1,24 @@
+main:
+  - title: "MaskApproxNet: A Novel Diffusion Model Approach for Remote Sensing Change Captioning"
+    authors: <strong><u>Dongwei Sun</u></strong>, Jing Yao, Wu Xue, Changsheng Zhou, Xiangyong Cao, Pedram Ghamisi
+    conference: TGRS, 2025.
+    pdf: https://arxiv.org/pdf/2412.19179
+    code: https://github.com/sundongwei/MaskApproxNet
+    page: ""
+    image: "./assets/img/mask_approx.png"
+
+  - title: "A Lightweight Sparse Focus Transformer for Remote Sensing Image Change Captioning"
+    authors: <strong><u>Dongwei Sun</u></strong>, Yajie Bao, Junmin Liu, Xiangyong Cao
+    conference: JSTARS, 2024.
+    pdf: https://doi.org/10.1109/JSTARS.2024.3471625
+    code: https://github.com/sundongwei/SFT_chag2cap
+    page: ""
+    image: "./assets/img/sft.png"
+
+  - title: "Active contours driven by Gaussian function and adaptive-scale local correntropy-based K-means clustering for fast image segmentation"
+    authors: Yangyang Song, Guohua Peng, <strong><u>Dongwei Sun</u></strong>, Xiaozhen Xie
+    conference: Signal Processing, 2020.
+    pdf: https://doi.org/10.1016/j.sigpro.2020.107625
+    code: ""
+    page: ""
+    image: "./assets/img/active.png"
