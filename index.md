@@ -26,7 +26,7 @@ Welcome! I am a Ph.D. candidate in Computer Science and Technology at Xi'an Jiao
 {% include_relative _includes/services.md %}
 
 <div id="visit-map" style="margin-top: 1.5rem;">
-  <div class="mapmyvisitors-wrapper" style="width: 100%; max-width: 65%; margin: 0 auto; overflow: hidden;">
+  <div class="mapmyvisitors-wrapper" style="width: 100%; max-width: 80%; margin: 0 auto; overflow: hidden;">
     <script type="text/javascript" id="mapmyvisitors" src="//mapmyvisitors.com/map.js?d=7xOrx_PdAg1zWyeoR8TImnSIr6Rj3t-REDDZTcnfECw&cl=ffffff&w=a"></script>
     <noscript>
       <a href="https://mapmyvisitors.com/web/1c0cj" title="Visit tracker">
