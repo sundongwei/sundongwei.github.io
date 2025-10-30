@@ -21,4 +21,17 @@ Welcome! I am a Ph.D. candidate in Computer Science and Technology at Xi'an Jiao
 
 {% include_relative _includes/publications.md %}
 
+{% include_relative _includes/arxiv.md %}
+
 {% include_relative _includes/services.md %}
+
+<div id="visit-map" style="margin-top: 1.5rem;">
+  <div class="mapmyvisitors-wrapper" style="width: 100%; max-width: 100%; overflow: hidden;">
+    <script type="text/javascript" id="mapmyvisitors" src="//mapmyvisitors.com/map.js?d=7xOrx_PdAg1zWyeoR8TImnSIr6Rj3t-REDDZTcnfECw&cl=ffffff&w=a"></script>
+    <noscript>
+      <a href="https://mapmyvisitors.com/web/1c0cj" title="Visit tracker">
+        <img src="https://mapmyvisitors.com/map.png?d=7xOrx_PdAg1zWyeoR8TImnSIr6Rj3t-REDDZTcnfECw&cl=ffffff" alt="Visit tracker map" style="max-width: 100%; height: auto; display: block;">
+      </a>
+    </noscript>
+  </div>
+</div>

@@ -1,0 +1,9 @@
+main:
+  # 示例条目（按需增删）
+  - title: "OralGPT: A Two-Stage Vision-Language Model for Oral Mucosal Disease Diagnosis and Description"
+    authors: Jia Zhang, Bodong Du, Yitong Miao, <strong><u>Dongwei Sun</u></strong><sup>✉️</sup>, Xiangyong Cao<sup>✉️</sup>
+    conference: arXiv, 2025.
+    pdf: https://arxiv.org/html/2510.13911v1
+    code: ""
+    page: ""
+    image: "./assets/img/oralgpt.png"
