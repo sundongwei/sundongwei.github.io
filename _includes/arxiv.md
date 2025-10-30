@@ -1,4 +1,4 @@
-<h2 id="arxiv" style="margin: 2px 0px -15px;">arXiv</h2>
+<h2 id="arxiv" style="margin: 2px 0px -15px;">arXivs</h2>
 
 <div class="publications">
 <ol class="bibliography">
