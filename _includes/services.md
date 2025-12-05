@@ -6,6 +6,7 @@
   <li><a href="https://www.grss-ieee.org/publications/transactions-on-geoscience-remote-sensing/"><autocolor>IEEE Transactions on Geoscience and Remote Sensing (TGRS)</autocolor></a></li>
   <li><a href="https://ieeexplore.ieee.org/xpl/RecentIssue.jsp?punumber=76"><autocolor>IEEE Transactions on Circuits and Systems for Video Technology (T-CSVT)</autocolor></a></li>
   <li><a href="https://ieeexplore.ieee.org/xpl/RecentIssue.jsp?punumber=19"><autocolor>IEEE Transactions on Instrumentation & Measurement (TIM)</autocolor></a></li>
+  <li><a href="https://www.grss-ieee.org/publications/geoscience-and-remote-sensing-letters/"><autocolor>IEEE Geoscience and Remote Sensing Letters</autocolor></a></li>
 </ul>
 
 <h4 style="margin:0 10px 0;">Conference Reviewers</h4>
