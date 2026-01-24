@@ -1,4 +1,12 @@
 main:
+  - title: "SCNet: Lightweight Spatial-Channel Attention Network for Remote Sensing Change Captioning"
+    authors: <strong><u>Dongwei Sun</u></strong>, Yuduo Wang, Jing Yao, Weikang Yu, Xiangyong Cao, Pedram Ghamisi
+    conference: TGRS, 2026.
+    pdf: ""
+    code:"" 
+    page: ""
+    image: "./assets/img/scnet.png"
+
   - title: "MaskApproxNet: A Novel Diffusion Model Approach for Remote Sensing Change Captioning"
     authors: <strong><u>Dongwei Sun</u></strong>, Jing Yao, Wu Xue, Changsheng Zhou, Xiangyong Cao, Pedram Ghamisi
     conference: TGRS, 2025.

@@ -13,7 +13,7 @@ Welcome! I am a Ph.D. candidate in Computer Science and Technology at Xi'an Jiao
 - **Multimodal Machine learning/Deep learning** 
 
 ## News
-
+- **[Jan. 2026]** SCNet is accepted by IEEE Transactions on Geoscience and Remote Sensing (TGRS).
 - **[Jul. 2025]** MaskApproxNet is accepted by IEEE Transactions on Geoscience and Remote Sensing (TGRS).
 - **[May. 2025]** Released SCNet: Lightweight Spatial-Channel Attention Network for Remote Sensing Change Captioning.
 - **[Mar. 2025]** Released MaskApproxNet: A Novel Diffusion Model Approach for Remote Sensing Change Captioning.
