@@ -2,7 +2,7 @@ main:
   - title: "SCNet: Lightweight Spatial-Channel Attention Network for Remote Sensing Change Captioning"
     authors: <strong><u>Dongwei Sun</u></strong>, Yuduo Wang, Jing Yao, Weikang Yu, Xiangyong Cao, Pedram Ghamisi
     conference: TGRS, 2026.
-    pdf: ""
+    pdf: "https://ieeexplore.ieee.org/document/11397416"
     code: "" 
     page: ""
     image: "./assets/img/scnet.png"
