@@ -7,3 +7,10 @@ main:
     code: ""
     page: ""
     image: "./assets/img/oralgpt.png"
+    bibtex: |
+      @article{zhang2025oralgpt,
+        title={OralGPT: A Two-Stage Vision-Language Model for Oral Mucosal Disease Diagnosis and Description},
+        author={Zhang, Jia and Du, Bodong and Miao, Yitong and Sun, Dongwei and Cao, Xiangyong},
+        journal={arXiv preprint arXiv:2510.13911},
+        year={2025}
+      }

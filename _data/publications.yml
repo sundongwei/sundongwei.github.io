@@ -63,3 +63,14 @@ main:
     code: ""
     page: ""
     image: "./assets/img/active.png"
+    bibtex: |
+      @article{SONG2020107625,
+        title = {Active contours driven by Gaussian function and adaptive-scale local correntropy-based K-means clustering for fast image segmentation},
+        journal = {Signal Processing},
+        volume = {174},
+        pages = {107625},
+        year = {2020},
+        issn = {0165-1684},
+        doi = {https://doi.org/10.1016/j.sigpro.2020.107625},
+        author = {Yangyang Song and Guohua Peng and Dongwei Sun and Xiaozhen Xie},
+      }
