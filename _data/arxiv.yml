@@ -18,9 +18,9 @@ main:
     authors: <strong><u>Dongwei Sun</u></strong>, Jing Yao, Kan Wei, Xiangyong Cao, Chen Wu, Zhenghui Zhao, Pedram Ghamisi, Jun Zhou, Jón Atli Benediktsson
     conference: arXiv, 2026.
     pdf: https://arxiv.org/html/2604.22333v1
-    code: https://sundongwei.github.io/changequery/
-    page: ""
-    image: ""
+    code: "" 
+    page: "https://sundongwei.github.io/changequery/"
+    image: "./assets/img/changequery.png"
     bibtex: |
       @misc{sun2026changequeryadvancingremotesensing,
         title={ChangeQuery: Advancing Remote Sensing Change Analysis for Natural and Human-Induced Disasters from Visual Detection to Semantic Understanding},
