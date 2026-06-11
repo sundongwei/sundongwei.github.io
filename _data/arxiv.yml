@@ -14,3 +14,20 @@ main:
         journal={arXiv preprint arXiv:2510.13911},
         year={2025}
       }
+  - title: "ChangeQuery: Advancing Remote Sensing Change Analysis for Natural and Human-Induced Disasters from Visual Detection to Semantic Understanding"
+    authors: <strong><u>Dongwei Sun</u></strong>, Jing Yao, Kan Wei, Xiangyong Cao, Chen Wu, Zhenghui Zhao, Pedram Ghamisi, Jun Zhou, Jón Atli Benediktsson
+    conference: arXiv, 2026.
+    pdf: https://arxiv.org/html/2604.22333v1
+    code: https://sundongwei.github.io/changequery/
+    page: ""
+    image: ""
+    bibtex: |
+      @misc{sun2026changequeryadvancingremotesensing,
+        title={ChangeQuery: Advancing Remote Sensing Change Analysis for Natural and Human-Induced Disasters from Visual Detection to Semantic Understanding},
+        author={Sun, Dongwei and Yao, Jing and Wei, Kan and Cao, Xiangyong and Wu, Chen and Zhao, Zhenghui and Ghamisi, Pedram and Zhou, Jun and Benediktsson, Jón Atli},
+        year={2026},
+        eprint={2604.22333},
+        archivePrefix={arXiv},
+        primaryClass={cs.CV},
+        url={https://arxiv.org/abs/2604.22333}
+      }
