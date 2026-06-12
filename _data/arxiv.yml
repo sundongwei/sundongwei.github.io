@@ -1,19 +1,5 @@
 main:
   # 示例条目（按需增删）
-  - title: "OralGPT: A Two-Stage Vision-Language Model for Oral Mucosal Disease Diagnosis and Description"
-    authors: Jia Zhang, Bodong Du, Yitong Miao, <strong><u>Dongwei Sun</u></strong><sup>✉️</sup>, Xiangyong Cao<sup>✉️</sup>
-    conference: arXiv, 2025.
-    pdf: https://arxiv.org/html/2510.13911v1
-    code: ""
-    page: ""
-    image: "./assets/img/oralgpt.png"
-    bibtex: |
-      @article{zhang2025oralgpt,
-        title={OralGPT: A Two-Stage Vision-Language Model for Oral Mucosal Disease Diagnosis and Description},
-        author={Zhang, Jia and Du, Bodong and Miao, Yitong and Sun, Dongwei and Cao, Xiangyong},
-        journal={arXiv preprint arXiv:2510.13911},
-        year={2025}
-      }
   - title: "ChangeQuery: Advancing Remote Sensing Change Analysis for Natural and Human-Induced Disasters from Visual Detection to Semantic Understanding"
     authors: <strong><u>Dongwei Sun</u></strong>, Jing Yao, Kan Wei, Xiangyong Cao, Chen Wu, Zhenghui Zhao, Pedram Ghamisi, Jun Zhou, Jón Atli Benediktsson
     conference: arXiv, 2026.
@@ -30,4 +16,18 @@ main:
         archivePrefix={arXiv},
         primaryClass={cs.CV},
         url={https://arxiv.org/abs/2604.22333}
+      }
+  - title: "OralGPT: A Two-Stage Vision-Language Model for Oral Mucosal Disease Diagnosis and Description"
+    authors: Jia Zhang, Bodong Du, Yitong Miao, <strong><u>Dongwei Sun</u></strong><sup>✉️</sup>, Xiangyong Cao<sup>✉️</sup>
+    conference: arXiv, 2025.
+    pdf: https://arxiv.org/html/2510.13911v1
+    code: ""
+    page: ""
+    image: "./assets/img/oralgpt.png"
+    bibtex: |
+      @article{zhang2025oralgpt,
+        title={OralGPT: A Two-Stage Vision-Language Model for Oral Mucosal Disease Diagnosis and Description},
+        author={Zhang, Jia and Du, Bodong and Miao, Yitong and Sun, Dongwei and Cao, Xiangyong},
+        journal={arXiv preprint arXiv:2510.13911},
+        year={2025}
       }

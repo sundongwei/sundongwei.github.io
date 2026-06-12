@@ -10,7 +10,7 @@ Welcome! I am a Ph.D. candidate in Computer Science and Technology at Xi'an Jiao
 ## Research Interests
 
 - **Remote Sensing Images Process**
-- **Multimodal Machine learning/Deep learning** 
+- **Multimodal Large Language Models, Reinforcement Learning** 
 
 ## News
 - **[Jan. 2026]** SCNet is accepted by IEEE Transactions on Geoscience and Remote Sensing (TGRS).
