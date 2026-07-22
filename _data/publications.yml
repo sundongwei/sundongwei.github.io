@@ -18,7 +18,7 @@ main:
         doi={10.1109/TGRS.2026.3665436}
       }
 
-  - title: "MaskApproxNet: A Novel Diffusion Model Approach for Remote Sensing Change Captioning"
+  - title: "MaskApproxNet: A Novel Diffusion Model Approach for Remote Sensing Change Captioning <span style=\"color:#d32f2f; font-size:0.82em;\">🏆 ESI Highly Cited Paper</span>"
     authors: <strong><u>Dongwei Sun</u></strong>, Jing Yao, Wu Xue, Changsheng Zhou, Xiangyong Cao, Pedram Ghamisi
     conference: TGRS, 2025.
     pdf: https://arxiv.org/pdf/2412.19179
