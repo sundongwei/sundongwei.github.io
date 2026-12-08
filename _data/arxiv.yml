@@ -1,12 +1,52 @@
 main:
-  # 示例条目（按需增删）
-  - title: "ChangeQuery: Advancing Remote Sensing Change Analysis for Natural and Human-Induced Disasters from Visual Detection to Semantic Understanding"
-    authors: <strong><u>Dongwei Sun</u></strong>, Jing Yao, Kan Wei, Xiangyong Cao, Chen Wu, Zhenghui Zhao, Pedram Ghamisi, Jun Zhou, Jón Atli Benediktsson
+  - title: "SARA: Semantic-Aware Rigid Alignment for Satellite-Assisted Scene Completion"
+    authors: <strong><u>Dongwei Sun</u></strong><sup>*</sup>, Qihao Qiu<sup>*</sup>, Jing Yao, Bowen Yao, Yujie Zhang, Baofeng Wang, Xiangyong Cao<sup>✉️</sup>
+    conference: Manuscript, 2026.
+    page: https://sundongwei.github.io/sara_project/
+    image: "./assets/img/sara.webp"
+
+  - title: "CoEvolve: Construct-to-Edit Visual Grounding with Bidirectional State Refinement"
+    authors: <strong><u>Dongwei Sun</u></strong><sup>*</sup>, Yujie Zhang<sup>*</sup>, Bowen Yao, Pei Liu, Jing Yao, Xiangyong Cao<sup>✉️</sup>
     conference: arXiv, 2026.
-    pdf: https://arxiv.org/html/2604.22333v1
-    code: "" 
-    page: "https://sundongwei.github.io/changequery/"
+    pdf: https://arxiv.org/pdf/2610.01710
+    page: https://sundongwei.github.io/CoEvolve_Project/
+    image: "./assets/img/coevolve.png"
+    bibtex: |
+      @misc{sun2026coevolve,
+        title={CoEvolve: Construct-to-Edit Visual Grounding with Bidirectional State Refinement},
+        author={Sun, Dongwei and Zhang, Yujie and Yao, Bowen and Liu, Pei and Yao, Jing and Cao, Xiangyong},
+        year={2026},
+        eprint={2610.01710},
+        archivePrefix={arXiv},
+        primaryClass={cs.AI},
+        url={https://arxiv.org/abs/2610.01710}
+      }
+
+  - title: "EchoChange: A Diffusion Language Model with Dual Pass Remasking for Factual Remote Sensing Disaster Change Captioning"
+    authors: <strong><u>Dongwei Sun</u></strong><sup>*</sup>, Bowen Yao<sup>*</sup>, Yujie Zhang, Pei Liu, Jing Yao, Xiangyong Cao
+    conference: arXiv, 2026.
+    pdf: https://arxiv.org/pdf/2608.01856
+    page: https://sundongwei.github.io/EchoChange_Project/
+    image: "./assets/img/echochange.png"
+    bibtex: |
+      @misc{sun2026echochange,
+        title={EchoChange: A Diffusion Language Model with Dual Pass Remasking for Factual Remote Sensing Disaster Change Captioning},
+        author={Sun, Dongwei and Yao, Bowen and Zhang, Yujie and Liu, Pei and Yao, Jing and Cao, Xiangyong},
+        year={2026},
+        eprint={2608.01856},
+        archivePrefix={arXiv},
+        primaryClass={cs.AI},
+        url={https://arxiv.org/abs/2608.01856}
+      }
+
+  - title: "ChangeQuery: Unified Building Damage Assessment with Optical-SAR Imagery"
+    authors: <strong><u>Dongwei Sun</u></strong>, Jing Yao, Xiangyong Cao, Kan Wei, Pei Liu, Chen Wu, Zhenghui Zhao, Pedram Ghamisi, Jun Zhou, Jón Atli Benediktsson
+    conference: arXiv, 2026.
+    pdf: https://arxiv.org/pdf/2604.22333
+    code: https://github.com/sundongwei/ChangeQuery
+    page: https://sundongwei.github.io/changequery_project/
     image: "./assets/img/changequery.png"
+    # The project and repository cite the archived preprint under its original title.
     bibtex: |
       @misc{sun2026changequeryadvancingremotesensing,
         title={ChangeQuery: Advancing Remote Sensing Change Analysis for Natural and Human-Induced Disasters from Visual Detection to Semantic Understanding},
@@ -17,12 +57,11 @@ main:
         primaryClass={cs.CV},
         url={https://arxiv.org/abs/2604.22333}
       }
+
   - title: "OralGPT: A Two-Stage Vision-Language Model for Oral Mucosal Disease Diagnosis and Description"
     authors: Jia Zhang, Bodong Du, Yitong Miao, <strong><u>Dongwei Sun</u></strong><sup>✉️</sup>, Xiangyong Cao<sup>✉️</sup>
     conference: arXiv, 2025.
     pdf: https://arxiv.org/html/2510.13911v1
-    code: ""
-    page: ""
     image: "./assets/img/oralgpt.png"
     bibtex: |
       @article{zhang2025oralgpt,
