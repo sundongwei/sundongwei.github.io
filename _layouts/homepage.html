@@ -35,6 +35,24 @@
     <link rel="stylesheet" href="./assets/css/publications-no-dark-mode.css">
     {% endif %}
 
+    <style media="screen">
+      .news-scroll {
+        max-height: var(--news-height);
+        overflow-y: auto;
+        scrollbar-width: thin;
+        scrollbar-color: #7189a0 transparent;
+        scrollbar-gutter: stable;
+        padding-right: 0.5em;
+      }
+
+      #news:has(+ .news-scroll)::after {
+        content: "Scroll for more ↕";
+        float: right;
+        font-size: 0.6em;
+        font-weight: normal;
+        line-height: 1.8;
+      }
+    </style>
   </head>
   <body>
     <div class="wrapper">
@@ -119,6 +137,25 @@
     <script src="{{ "/assets/js/scale.fix.js" | relative_url }}"></script>
     
     <script>
+      const news = document.querySelector('#news + ul');
+      const visibleCount = 5;
+      if (news && news.children.length > visibleCount) {
+        news.classList.add('news-scroll');
+        news.tabIndex = 0;
+        news.setAttribute('aria-labelledby', 'news');
+
+        // Measure complete entries so wrapping and font changes keep the fifth item visible.
+        const entries = Array.from(news.children).slice(0, visibleCount);
+        function fitNews() {
+          const top = entries[0].getBoundingClientRect().top;
+          const bottom = entries[visibleCount - 1].getBoundingClientRect().bottom;
+          news.style.setProperty('--news-height', (bottom - top) + 'px');
+        }
+        fitNews();
+        const observer = new ResizeObserver(fitNews);
+        entries.forEach(entry => observer.observe(entry));
+      }
+
       function copyBibtex(btn, elementId) {
           var text = document.getElementById(elementId).textContent.trim();
           if (navigator.clipboard) {

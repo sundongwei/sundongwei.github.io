@@ -15,6 +15,7 @@ Welcome! I am a Ph.D. candidate in Computer Science and Technology at Xi'an Jiao
 - **AI Infrastructure (AI Infra), Efficient Model Training and Inference**
 
 ## News
+- **[Dec. 2026]** [CoEvolve](https://sundongwei.github.io/CoEvolve_Project/) was accepted at **ICLR 2027**.
 - **[Nov. 2026]** I began joint Ph.D. training in the United Kingdom.
 - **[Jul. 2026]** MaskApproxNet was designated an ESI Highly Cited Paper.
 - **[Jan. 2026]** SCNet is accepted by IEEE Transactions on Geoscience and Remote Sensing (TGRS).
